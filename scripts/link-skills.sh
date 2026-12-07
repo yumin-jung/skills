@@ -26,6 +26,7 @@ VENDOR=(
   vendor/mattpocock-skills/skills/engineering/to-tickets
   vendor/mattpocock-skills/skills/productivity/grilling
   vendor/mattpocock-skills/skills/productivity/writing-for-agents
+  vendor/ibelick-skills/skills/extract-taste
 )
 
 RETIRED=(

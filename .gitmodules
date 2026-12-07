@@ -4,3 +4,6 @@
 [submodule "vendor/make-interfaces-feel-better"]
 	path = vendor/make-interfaces-feel-better
 	url = https://github.com/jakubkrehel/make-interfaces-feel-better.git
+[submodule "vendor/ibelick-skills"]
+	path = vendor/ibelick-skills
+	url = https://github.com/ibelick/skills.git

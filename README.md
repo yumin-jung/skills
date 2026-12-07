@@ -103,6 +103,12 @@ Not mine — credit and copyright stay with their authors. `vendor/` holds a com
 | [improve-codebase-architecture](./vendor/mattpocock-skills/skills/engineering/improve-codebase-architecture/SKILL.md) | Find deepening opportunities, report them, grill the one you pick. |
 | [writing-for-agents](./vendor/mattpocock-skills/skills/productivity/writing-for-agents/SKILL.md) | How to write a skill, an AGENTS.md, a CLAUDE.md. |
 
+### [ibelick/skills](https://github.com/ibelick/skills)
+
+| Skill | What it does |
+| --- | --- |
+| [extract-taste](./vendor/ibelick-skills/skills/extract-taste/SKILL.md) | Turn a site, image or video into a canvas of its taste in real code: palette, fonts, type scale, signature moment, key elements. |
+
 ## Retired
 
 Borrowed skills I stopped using. They stay in `vendor/` for reference, but `link-skills.sh` never links them and removes links left by earlier runs.
